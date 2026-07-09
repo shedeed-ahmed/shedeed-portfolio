@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Shedeed Ahmed - Artificial Intelligence undergraduate focused on Python, Data Analysis, Machine Learning, Data Science, and practical AI projects." />
+  <title>Shedeed Ahmed | AI & Data Science Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <canvas id="networkCanvas"></canvas>
+  <div class="scrollbar-progress" id="scrollProgress"></div>
+
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="logo"><span>Shedeed</span> Ahmed</a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a class="nav-link active" href="#home">Home</a></li>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#education">Education</a></li>
+        <li><a class="nav-link" href="#projects">Projects</a></li>
+        <li><a class="nav-link" href="#certificates">Certificates</a></li>
+        <li><a class="nav-link contact-pill" href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="theme-btn" id="themeBtn" aria-label="Toggle theme"><i class="fa-solid fa-sun"></i></button>
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-content reveal">
+          <p class="hello">Hi, I'm</p>
+          <h1>Shedeed <span>Ahmed</span></h1>
+          <h2>AI Student | Machine Learning | Data Science</h2>
+          <p class="hero-text">
+            I build practical AI and data science projects using Python, machine learning, exploratory data analysis,
+            feature engineering, model evaluation, and Streamlit deployment. I am currently seeking internship
+            opportunities in Data Science, Machine Learning, AI, or Data Analysis.
+          </p>
+          <div class="hero-buttons">
+            <a href="assets/Shedeed_Ahmed_CV.pdf" target="_blank" class="btn primary">View My CV</a>
+            <a href="#projects" class="btn secondary">View Projects</a>
+          </div>
+          <div class="hero-social">
+            <a href="https://www.linkedin.com/in/shedeed-ahmed-8995ba386" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://github.com/shedeed-ahmed" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.kaggle.com/shedeedahmed" target="_blank" aria-label="Kaggle"><i class="fa-brands fa-kaggle"></i></a>
+            <a href="https://leetcode.com/u/shedeed_ahmed/" target="_blank" aria-label="LeetCode"><i class="fa-solid fa-code"></i></a>
+            <a href="https://codeforces.com/profile/shedeed_ahmed" target="_blank" aria-label="Codeforces"><i class="fa-solid fa-terminal"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-title reveal"><i class="fa-solid fa-user"></i><h2>About Me</h2></div>
+        <div class="about-grid">
+          <div class="about-image reveal"><img src="assets/profile.jpg" alt="Shedeed Ahmed" /></div>
+          <div class="about-content reveal">
+            <h3>Who I Am</h3>
+            <p>
+              I am an Artificial Intelligence undergraduate at Arab Open University with practical experience in Python,
+              SQL, data analysis, machine learning, EDA, feature engineering, model evaluation, and Streamlit deployment.
+            </p>
+            <p>
+              I have delivered 4 end-to-end portfolio projects covering demand forecasting, stockout analysis, customer churn,
+              e-commerce analytics, customer segmentation, and health classification. My goal is to apply AI and data skills
+              to real business problems and keep improving through internships and hands-on projects.
+            </p>
+            <div class="about-links">
+              <a href="#"><i class="fa-solid fa-location-dot"></i> Giza, Egypt</a>
+              <a href="mailto:shedeed4u.123@gmail.com"><i class="fa-solid fa-envelope"></i> shedeed4u.123@gmail.com</a>
+              <a href="tel:+201025217049"><i class="fa-solid fa-phone"></i> +20 102 521 7049</a>
+              <a href="https://www.linkedin.com/in/shedeed-ahmed-8995ba386" target="_blank"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+              <a href="https://github.com/shedeed-ahmed" target="_blank"><i class="fa-brands fa-github"></i> GitHub</a>
+              <a href="assets/Shedeed_Ahmed_CV.pdf" target="_blank"><i class="fa-solid fa-file-pdf"></i> CV</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-title reveal"><i class="fa-solid fa-code"></i><h2>Skills</h2></div>
+        <div class="skills-grid">
+          <article class="skill-card reveal"><div class="skill-icon"><i class="fa-solid fa-laptop-code"></i></div><h3>Programming & Databases</h3><div class="chips"><span>Python</span><span>SQL</span><span>R</span><span>NoSQL Basics</span><span>Git</span><span>GitHub</span></div></article>
+          <article class="skill-card reveal"><div class="skill-icon"><i class="fa-solid fa-chart-simple"></i></div><h3>Data Analysis</h3><div class="chips"><span>Pandas</span><span>NumPy</span><span>Data Cleaning</span><span>Data Preprocessing</span><span>EDA</span><span>RFM Analysis</span></div></article>
+          <article class="skill-card reveal"><div class="skill-icon"><i class="fa-solid fa-brain"></i></div><h3>Machine Learning</h3><div class="chips"><span>Scikit-learn</span><span>Supervised Learning</span><span>Unsupervised Learning</span><span>Classification</span><span>Regression</span><span>Model Evaluation</span></div></article>
+          <article class="skill-card reveal"><div class="skill-icon"><i class="fa-solid fa-microchip"></i></div><h3>Deep Learning Basics</h3><div class="chips"><span>Neural Networks</span><span>CNN Basics</span><span>RNN Basics</span><span>LSTM Basics</span><span>PyTorch Basics</span><span>TensorFlow/Keras Basics</span></div></article>
+          <article class="skill-card reveal"><div class="skill-icon"><i class="fa-solid fa-rocket"></i></div><h3>Tools & Deployment</h3><div class="chips"><span>Jupyter Notebook</span><span>Kaggle Notebooks</span><span>Streamlit</span><span>Microsoft Office</span><span>GitHub Pages</span><span>Netlify</span></div></article>
+          <article class="skill-card reveal"><div class="skill-icon"><i class="fa-solid fa-diagram-project"></i></div><h3>Project Areas</h3><div class="chips"><span>Demand Forecasting</span><span>Stockout Analysis</span><span>Customer Churn</span><span>E-Commerce Analytics</span><span>Customer Segmentation</span><span>Classification</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section education-section" id="education">
+      <div class="container">
+        <div class="section-title reveal"><i class="fa-solid fa-graduation-cap"></i><h2>Education</h2></div>
+        <div class="education-card reveal">
+          <div class="education-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+          <div>
+            <h3>B.Sc. in Artificial Intelligence</h3>
+            <p class="education-school">Arab Open University</p>
+            <p class="education-date"><i class="fa-regular fa-calendar"></i> Sep 2023 - Jun 2027 Expected</p>
+            <div class="education-note"><strong>Focus Areas:</strong><p>Data Science, Machine Learning, AI projects, EDA, model evaluation, and practical technical learning.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-title reveal"><i class="fa-solid fa-diagram-project"></i><h2>Projects</h2></div>
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-top"><div class="project-icon"><i class="fa-solid fa-chart-line"></i></div><a href="https://github.com/shedeed-ahmed" target="_blank" aria-label="GitHub project"><i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+            <h3>Fresh Retail Demand Forecasting & Stockout Intelligence</h3>
+            <p>Designed a stockout-aware forecasting workflow using a 100,000-record fresh retail sample. Engineered 14 features and benchmarked a baseline against Random Forest, improving R2 from 0.48 to 0.75 and reducing MAE from 0.473 to 0.350.</p>
+            <div class="chips small"><span>Python</span><span>Pandas</span><span>Scikit-learn</span><span>Random Forest</span><span>Streamlit</span></div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-top"><div class="project-icon"><i class="fa-solid fa-users-gear"></i></div><a href="https://github.com/shedeed-ahmed" target="_blank" aria-label="GitHub project"><i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+            <h3>Customer Churn Prediction</h3>
+            <p>Developed a 5-step supervised learning workflow for a banking churn case: data cleaning, EDA, feature engineering, model training, and evaluation. Examined activity level, complaints, and spending behavior to identify churn drivers.</p>
+            <div class="chips small"><span>Python</span><span>Pandas</span><span>Seaborn</span><span>Scikit-learn</span><span>Classification</span></div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-top"><div class="project-icon"><i class="fa-solid fa-cart-shopping"></i></div><a href="https://github.com/shedeed-ahmed" target="_blank" aria-label="GitHub project"><i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+            <h3>E-Commerce Sales Analysis & Customer Segmentation</h3>
+            <p>Analyzed revenue trends, top products, customer behavior patterns, and sales performance. Applied RFM segmentation across recency, frequency, and monetary value to support marketing and retention decisions.</p>
+            <div class="chips small"><span>Python</span><span>Pandas</span><span>Matplotlib</span><span>Seaborn</span><span>RFM Analysis</span></div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-top"><div class="project-icon"><i class="fa-solid fa-heart-pulse"></i></div><a href="https://github.com/shedeed-ahmed" target="_blank" aria-label="GitHub project"><i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+            <h3>Heart Disease Prediction</h3>
+            <p>Created a supervised classification workflow using patient health data to estimate heart disease risk across 2 classes. Evaluated classical ML models and a simple neural network using accuracy, precision, recall, F1-score, and confusion matrix.</p>
+            <div class="chips small"><span>Python</span><span>Scikit-learn</span><span>TensorFlow/Keras</span><span>EDA</span><span>Classification</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section certificates-section" id="certificates">
+      <div class="container">
+        <div class="section-title reveal"><i class="fa-solid fa-certificate"></i><h2>Certificates</h2></div>
+        <div class="certificates-grid">
+          <article class="certificate-card reveal"><div class="certificate-logo cisco">CISCO</div><div class="certificate-body"><h3>Introduction to Data Science</h3><p>Cisco Networking Academy - Issued Jun 2026</p><div class="chips small"><span>Data Science</span><span>Data Analytics</span><span>AI & ML Careers</span></div></div><a href="certificates/Cisco-Introduction-to-Data-Science.pdf" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i></a></article>
+          <article class="certificate-card reveal"><div class="certificate-logo route">ROUTE</div><div class="certificate-body"><h3>Artificial Intelligence & Machine Learning Diploma</h3><p>Route Academy - Issued Nov 2025</p><div class="chips small"><span>AI</span><span>Machine Learning</span><span>Diploma</span></div></div><a href="certificates/Route-AI-Machine-Learning-Diploma.pdf" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i></a></article>
+          <article class="certificate-card reveal"><div class="certificate-logo ibm">IBM</div><div class="certificate-body"><h3>Artificial Intelligence Fundamentals</h3><p>IBM SkillsBuild - Issued Feb 2026</p><div class="chips small"><span>AI Fundamentals</span><span>IBM</span></div></div><a href="certificates/IBM-AI-Fundamentals.pdf" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i></a></article>
+          <article class="certificate-card reveal"><div class="certificate-logo dlai">DL</div><div class="certificate-body"><h3>Supervised Machine Learning</h3><p>DeepLearning.AI / Coursera - Issued Feb 2026</p><div class="chips small"><span>Regression</span><span>Classification</span></div></div><a href="certificates/DeepLearningAI-Supervised-Machine-Learning.pdf" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i></a></article>
+          <article class="certificate-card reveal"><div class="certificate-logo google">G</div><div class="certificate-body"><h3>Introduction to Generative AI</h3><p>Google Cloud / Simplilearn - Issued Mar 2026</p><div class="chips small"><span>Generative AI</span><span>AI Concepts</span></div></div><a href="certificates/Introduction-to-Generative-AI.pdf" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i></a></article>
+          <article class="certificate-card reveal"><div class="certificate-logo iti">ITI</div><div class="certificate-body"><h3>Python Programming Basics</h3><p>ITI Mahara-Tech - Issued Dec 2025</p><div class="chips small"><span>Python</span><span>Programming</span></div></div><a href="certificates/ITI-MaharaTech-Python-Programming-Basics.pdf" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i></a></article>
+          <article class="certificate-card reveal"><div class="certificate-logo uda">U</div><div class="certificate-body"><h3>Intro to AI and Generative AI</h3><p>Udacity - Issued Mar 2026</p><div class="chips small"><span>AI</span><span>GenAI</span></div></div><a href="certificates/Udacity-Intro-to-AI-and-GenAI.pdf" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i></a></article>
+          <article class="certificate-card reveal"><div class="certificate-logo aws">AWS</div><div class="certificate-body"><h3>AWS AI Practitioner Challenge</h3><p>Udacity / AWS - Issued Apr 2026</p><div class="chips small"><span>AWS</span><span>AI Practitioner</span></div></div><a href="certificates/Udacity-AWS-AI-Practitioner-Challenge.pdf" target="_blank"><i class="fa-solid fa-arrow-up-right-from-square"></i></a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section profiles-section">
+      <div class="container">
+        <div class="section-title reveal"><i class="fa-solid fa-trophy"></i><h2>Problem Solving Profiles</h2></div>
+        <div class="profiles-grid">
+          <a class="profile-link-card reveal" href="https://leetcode.com/u/shedeed_ahmed/" target="_blank"><i class="fa-solid fa-code"></i><div><h3>LeetCode</h3><p>Practice profile for algorithms and problem solving.</p></div><span><i class="fa-solid fa-arrow-up-right-from-square"></i></span></a>
+          <a class="profile-link-card reveal" href="https://codeforces.com/profile/shedeed_ahmed" target="_blank"><i class="fa-solid fa-terminal"></i><div><h3>Codeforces</h3><p>Competitive programming and problem-solving practice.</p></div><span><i class="fa-solid fa-arrow-up-right-from-square"></i></span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-title reveal"><i class="fa-solid fa-envelope"></i><h2>Contact Me</h2></div>
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <h3>Contact Information</h3>
+            <p>Feel free to reach out for AI, Data Science, Machine Learning, or internship opportunities.</p>
+            <div class="contact-item"><i class="fa-solid fa-location-dot"></i><div><strong>Location</strong><span>Giza, Egypt</span></div></div>
+            <div class="contact-item"><i class="fa-solid fa-envelope"></i><div><strong>Email</strong><span>shedeed4u.123@gmail.com</span></div></div>
+            <div class="contact-item"><i class="fa-solid fa-phone"></i><div><strong>Phone</strong><span>+20 102 521 7049</span></div></div>
+            <h4>Follow Me</h4>
+            <div class="contact-social">
+              <a href="https://www.linkedin.com/in/shedeed-ahmed-8995ba386" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
+              <a href="https://github.com/shedeed-ahmed" target="_blank"><i class="fa-brands fa-github"></i></a>
+              <a href="https://www.kaggle.com/shedeedahmed" target="_blank"><i class="fa-brands fa-kaggle"></i></a>
+              <a href="https://medium.com/@shedeed4u.123" target="_blank"><i class="fa-brands fa-medium"></i></a>
+              <a href="https://leetcode.com/u/shedeed_ahmed/" target="_blank"><i class="fa-solid fa-code"></i></a>
+              <a href="https://codeforces.com/profile/shedeed_ahmed" target="_blank"><i class="fa-solid fa-terminal"></i></a>
+            </div>
+          </div>
+          <form class="contact-form reveal" id="contactForm">
+            <input type="text" name="name" placeholder="Your Name" required />
+            <input type="email" name="email" placeholder="Your Email" required />
+            <input type="text" name="subject" placeholder="Subject" />
+            <textarea name="message" rows="6" placeholder="Your Message" required></textarea>
+            <button class="btn primary" type="submit">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+            <p class="form-note">This form opens your email app with the message content.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button class="rocket-top" id="rocketTop" aria-label="Back to top"><i class="fa-solid fa-rocket"></i></button>
+  <footer class="footer"><div class="container footer-inner"><p>© 2026 Shedeed Ahmed. All rights reserved.</p><p>AI Undergraduate | Python | Data Analysis | Machine Learning</p></div></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
